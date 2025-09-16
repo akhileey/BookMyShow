@@ -1,0 +1,122 @@
+.main{
+    width: 100vw;
+    height: 50px;
+    
+    display: flex;
+    justify-content:space-between;
+    margin-top: 10px;
+    background-color: white;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    
+}
+.logo{
+    width: 150px;
+    height: 50px;
+    margin-left: 10px;
+}
+.leftside{
+    width: 100vw;
+    height: 30px;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    
+    
+}
+
+.rightside{
+    width: 100vw;
+    height: 50px;
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    align-items: center;
+}
+.button{
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+}
+.button:active{
+    color: black;
+    background-color: red;
+}
+.icon{
+    height: 50px;
+    width: 50px;
+}
+.navbar2{
+    height: 40px;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:rgb(225, 224, 224);
+    margin-top: 10px;
+    margin-bottom: 10px;
+    
+    
+}
+.leftside2{
+   width: 100vw;
+    height: 30px;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+  
+}
+.rightside2{
+    width: 100vw;
+    height: 30px;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+.mainbg{
+    height: 500px;
+    width: 100vw;
+    
+}
+.mainbg img{
+    height: 450px;
+    width: 100vw;
+    
+}
+    
+
+
+
+    
+
+.movies01{
+   
+    display: flex;
+    justify-content: center;
+    
+    margin-left: 100px;
+    margin-top: -430px;
+    
+    flex-direction: column;
+    flex-wrap: wrap;
+    
+
+
+}
+
+.movies01 img{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+     height: 400px;
+    width: 250px;
+    opacity: 100%;
+    box-shadow: 100%;
+
+    
+}
+.name1{
+    display: flex;
+    
+}

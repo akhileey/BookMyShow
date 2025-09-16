@@ -1,0 +1,444 @@
+.main{
+    width: 100vw;
+    height: 50px;
+    
+    display: flex;
+    justify-content:space-between;
+    margin-top: 10px;
+    background-color: white;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    
+}
+.logo{
+    width: 150px;
+    height: 50px;
+    margin-left: 10px;
+}
+.leftside{
+    width: 100vw;
+    height: 30px;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    
+    
+}
+
+.rightside{
+    width: 100vw;
+    height: 50px;
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    align-items: center;
+}
+.button{
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+}
+.button:active{
+    color: black;
+    background-color: red;
+}
+.icon{
+    height: 50px;
+    width: 50px;
+}
+.navbar2{
+    height: 40px;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:rgb(225, 224, 224);
+    margin-top: 10px;
+    margin-bottom: 10px;
+    
+    
+}
+.leftside2{
+   width: 100vw;
+    height: 30px;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+  
+}
+.rightside2{
+    width: 100vw;
+    height: 30px;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+.slide1{
+    height: 300px;
+    width: 100vw;
+    display: flex;
+margin-top: 10px;
+margin-bottom: 20px;
+border-radius: 20px;
+}
+
+
+
+
+   
+
+
+
+.top{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    margin-left: 40px;
+    margin-right: 50px;
+    margin-bottom: 10px;
+}
+/* .bottom{
+    height: 200px;
+    width: 100vw;
+    display: flex;
+
+    padding-top: 10px;
+    flex-wrap: wrap;
+    
+} */
+.cards{
+    height: 400px;
+    width:100vw;
+    display: flex;
+    margin-left: 35px;
+
+    
+} 
+
+.movies1{
+    height: 400px;
+    width: 250px;
+    display: flex;
+   
+    flex-direction: column;
+}
+.movies1 img{
+     height: 100%;
+    border-radius: 10px;
+    height: 330px;
+    width: 200px;
+}
+.movies2{
+    height: 400px;
+    width: 250px;
+    display: flex;
+    
+    flex-direction: column;
+}
+.movies2 img{
+     height: 100%;
+    border-radius: 10px;
+    height: 330px;
+    width: 200px;
+}
+
+.movies3{
+    height: 400px;
+    width: 250px;
+    display: flex;
+   
+    flex-direction: column;
+}
+.movies3 img{
+     height: 100%;
+    border-radius: 10px;
+    height: 330px;
+    width: 200px;
+}
+.movies4{
+    height: 400px;
+    width: 250px;
+    display: flex;
+    
+    flex-direction: column;
+}
+.movies4 img{
+     height: 100%;
+    border-radius: 10px;
+    height: 330px;
+    width: 200px;
+}
+.movies5{
+    height: 400px;
+    width: 250px;
+    display: flex;
+    
+    flex-direction: column;
+    
+}
+.movies5 img{
+     height: 100%;
+    border-radius: 10px;
+    height: 330px;
+    width: 200px;
+}
+
+.ads{
+    height: 150px;
+    width: 100vw;
+    display: flex;
+    justify-content: space-around;
+    
+}
+.ads img{
+    height: 150px;
+    width: 100vw;
+
+}
+.liveevents{
+    display: flex;
+    
+    width: 100vw;
+  
+}
+.live{
+    display: flex;
+    width: 100vw;
+    
+    margin-left: 20px;
+    
+
+}
+.img{
+    height: 250px;
+    width: 100vw;
+    
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10px;
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+.main5{
+    height: 400px;
+    width: 100vw;
+    background-color: rgb(45, 45, 86);
+}
+/* .style{
+    color: white;
+    
+    
+    
+    
+} */
+.icon2{
+    height: 70px;
+    width: 70px;  
+    padding-top: 5px;
+    margin-top: 30px;
+    margin-left: 50px;
+    color: rgb(255, 63, 63);
+}
+.main5{
+    height: 700px;
+    width: 100vw;
+    color: white;
+    
+}
+.k1{
+    margin-left: 125px;
+    margin-top: -65px;
+    color: white; 
+}
+.k2{
+    margin-left: 50px;
+    margin-top: 50px;
+
+}
+.cards1{
+    height: 600px;
+    width:100vw;
+    display: flex;
+    justify-content: space-around;
+    
+    
+} 
+
+.m1{
+    height: 300px;
+    width: 200px;
+    display: flex;
+    /* margin-left: 100px; */
+    
+    flex-direction: column;
+    
+    
+    gap: 5px;
+
+}
+
+.m1 img{
+    height: 100%;
+    border-radius: 10px;
+}
+.m2{
+    height: 300px;
+    width: 200px;
+    display: flex;
+    margin-left: 5px;
+    
+    flex-direction: column;
+    gap: 5px;
+
+
+}
+
+.m2 img{
+    height: 100%;
+    border-radius: 10px;
+}
+.m3{
+    height: 300px;
+    width: 200px;
+    display: flex;
+    margin-left: 5px;
+    
+    flex-direction: column;
+    gap: 5px;
+
+
+}
+
+.m3 img{
+    height: 100%;
+    border-radius: 10px;
+}
+.m4{
+    height: 300px;
+    width: 200px;
+    display: flex;
+    margin-left: 5px;
+    
+    flex-direction: column;
+    gap: 5px;
+    
+
+
+}
+
+.m4 img{
+    height: 100%;
+    border-radius: 10px;
+}
+.m5{
+    height: 300px;
+    width: 200px;
+    display: flex;
+    margin-left: 5px;
+    
+    flex-direction: column;
+    gap: 5px;
+    
+
+
+}
+
+.m5 img{
+    height: 100%;
+    border-radius: 10px;
+}
+.liveevents{
+    height: 300px;
+    width: 100vw;
+    display: flex;
+}
+.live1{
+    margin-left: 30px;
+   
+    color: black;
+    margin-top: -100px;
+}
+.cardss{
+    height: 600px;
+    width:100vw;
+    display: flex;
+    justify-content: space-around;
+    margin-top: -350px;
+    
+} 
+.movies11{
+    height: 300px;
+    width: 200px;
+    display: flex;
+    margin-left: 5px;
+    color: black;
+    
+    flex-direction: column;
+    gap: 5px;
+    
+
+
+}
+
+.movies11 img{
+    height: 100%;
+    border-radius: 10px;
+}
+.movies22{
+    height: 300px;
+    width: 200px;
+    display: flex;
+    margin-left: 50px;
+    margin-right: 10px;
+    flex-direction: column;
+    color: black;
+    gap: 5px;
+    
+}
+.movies22 img{
+     height: 100%;
+    border-radius: 10px;
+}
+.movies33{
+    height: 300px;
+    width: 200px;
+    display: flex;
+    margin-left: 50px;
+    margin-right: 10px;
+    flex-direction: column;
+    color: black;
+    gap: 5px;
+    
+}
+.movies33 img{
+     height: 100%;
+    border-radius: 10px;
+}
+.movies44{
+    height: 300px;
+    width: 200px;
+    display: flex;
+    margin-left: 50px;
+    margin-right: 10px;
+    flex-direction: column;
+    color: black;
+    gap: 5px;
+}
+.movies44 img{
+     height: 100%;
+    border-radius: 10px;
+}
+.movies55{
+    height: 300px;
+    width: 200px;
+    display: flex;
+    margin-left: 50px;
+    margin-right: 10px;
+    flex-direction: column;
+    color: black;
+    gap: 5px;
+}
+.movies55 img{
+     height: 100%;
+    border-radius: 10px;
+}
